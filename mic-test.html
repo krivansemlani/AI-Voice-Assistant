@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<body>
+<button onclick="startSpeech()">Start</button>
+<p id="out"></p>
+<script>
+  function startSpeech() {
+    const recognition = new webkitSpeechRecognition();
+    recognition.lang = 'en-US';
+    recognition.onresult = (e) => {
+      document.getElementById("out").textContent = e.results[0][0].transcript;
+    };
+    recognition.start();
+  }
+</script>
+</body>
+</html>

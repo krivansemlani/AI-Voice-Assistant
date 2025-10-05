@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "AetherAI",
+  "version": "1.0",
+  "description": "Voice + screen capture for Physics hints",
+  "permissions": ["tabs", "activeTab"],
+  "host_permissions": ["<all_urls>"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "128": "icon.png"
+    }
+  },
+  "icons": {
+    "128": "icon.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "marked.min.js",
+        "tesseract.min.js",
+        "worker.min.js",
+        "tesseract-core.wasm.js"
+      ],
+      "matches": ["<all_urls>"]
+    }
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self' 'wasm-unsafe-eval'; object-src 'self'"
+  }
+}

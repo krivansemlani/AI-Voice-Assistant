@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>AI Tutor</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="popup-container">
+    <header>
+      <h1 class="brand-title">AetherAI</h1>
+      <p class="subtitle">Physics, Unlocked.</p>
+    </header>
+
+    <section class="audio-section">
+      <button id="start-btn" class="mic-btn" title="Start Listening">
+        <span class="mic-icon">🎤</span> Start Listening
+      </button>
+      <div id="output" class="output-area">Click the button and speak</div>
+      <div id="spinner" class="spinner" style="display:none;"></div>
+    </section>
+
+    <!-- Screenshot + OCR UI section HIDDEN (but still in DOM for logic) -->
+    <section class="screenshot-section" style="display: none;">
+      <h2 class="preview-title">Screenshot Preview</h2>
+      <div class="screenshot-frame">
+        <img id="screenshot" src="" alt="Screenshot preview will appear here" />
+      </div>
+    </section>
+
+    <div id="ai-controls" style="display: none;">
+      <button id="copy-btn" class="copy-btn">Copy Answer</button>
+    </div>
+
+  </div>
+
+  <script src="tesseract.min.js"></script>
+  <script src="marked.min.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
